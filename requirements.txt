@@ -1,0 +1,15 @@
+fastapi==0.115.5
+uvicorn[standard]==0.32.1
+pydantic==2.9.2
+pydantic-settings==2.6.1
+python-dotenv==1.0.1
+chromadb==0.5.23
+pdfplumber==0.11.4
+# sentence-transformers installs separately (large download — ~500MB with torch)
+# Run: pip install sentence-transformers  (needed for Phase 3 local embeddings)
+sentence-transformers==3.3.1
+ibm-watsonx-ai==1.7.1
+aiosqlite==0.20.0
+pytest==8.3.4
+pytest-asyncio==0.24.0
+httpx==0.27.2
